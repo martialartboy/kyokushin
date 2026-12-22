@@ -74,7 +74,7 @@
 
 | Field | Content |
 | --- | --- |
-| Romaji | Hitotsu, wareware wa, shōgai no shūgyō o karate no michi ni tsūji, Kyokushin no michi o mattō suru koto. |
+| Romaji | Hitotsu, wareware wa, shōgai no shugyō o karate no michi ni tsūji, Kyokushin no michi o mattō suru koto. |
 | Japanese Script | 一、吾々は生涯の修行を空手の道に通じ、極真の道を全うすること |
 | English Pronunciation | Hee-toht-soo, wah-reh-wah-reh wah, shoh-guy noh shoo-gyoh oh kah-rah-teh noh mee-chee nee tsoo-jee, kyoh-koo-sheen noh mee-chee oh maht-toh soo-roo koh-toh. |
 | Accurate Translation | “We shall devote our lifelong training and self-cultivation to the Way of Karate and fulfill the Way of Kyokushin.” |
