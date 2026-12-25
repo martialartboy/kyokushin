@@ -8,8 +8,6 @@
 | **Chūdan** | chū-dan (long, unrounded Japanese "ū") [tɕɯː.daɴ] | Chūdan | 中段 | Middle level; from the shoulders to the belt line: chest, abdomen, and sides |
 | **Gedan** | ge-dan [ɡe.daɴ] | Gedan | 下段 | Lower level; from the belt line downward: lower abdomen, groin, and legs |
 
-# Directions, Positions, and Rotational Movement
-
 ## Directions, Positions, and Rotational Movement
 
 | Term | Pronunciation | Rōmaji | Japanese Script | Meaning |
